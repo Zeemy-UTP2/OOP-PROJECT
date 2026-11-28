@@ -1,6 +1,6 @@
 namespace CinemaBookingLib
 {
-    // Malaysian movie age ratings
+    // Malaysian movie age ratings.
     public enum AgeRating
     {
         U,
@@ -8,7 +8,7 @@ namespace CinemaBookingLib
         Plus18
     }
 
-    // The state of a booking
+    // The state of a booking.
     public enum BookingStatus
     {
         Pending,
