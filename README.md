@@ -4,7 +4,7 @@ OOP group project (TGB1103). **CinemaBookingLib** is a C# class library for book
 
 ![Screenshot of the WinForms app](docs/screenshot.png)
 
-**Demo video:** [YouTube link here]
+**Demo video:** https://youtu.be/QVMM1dTV5Sk
 
 ## Projects
 
